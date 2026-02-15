@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://payflow-finance.com/sitemap.xml
